@@ -1,0 +1,43 @@
+Prompt internet connectivity
+
+Summary
+- Design a responsive web app (desktop + mobile) for checking internet speed and connectivity, showing results and history with print support.
+
+Layout structure
+- Global layout:
+  - Header: app name/logo on left, simple tagline on right.
+  - Main area with 2 primary cards/buttons:
+    - “Internet Speed Check”
+    - “Internet Connectivity”
+  - Footer: copyright, short description.
+
+- Results area:
+  - Appears below options after a test runs.
+  - For speed:
+    - Large primary metric (Download speed) with unit (Mbps).
+    - Secondary metrics: Upload speed, Ping, Jitter.
+    - Visual indicator (gauge bar or radial meter) and status text (“Good / Moderate / Poor”).
+  - For connectivity:
+    - Status indicator (icon + text: “Online / Offline / Unstable”).
+    - Details: current network type, last check time, packet loss, DNS resolution status.
+
+- History section:
+  - Tab or button “History” near results area.
+  - Table/list of past tests: Date/Time, Type (Speed/Connectivity), Summary result, Location/Device (optional).
+  - Filter by type and date range.
+  - “Print” button clearly visible to print history (or current results).
+
+Visual style
+- Clean, modern, flat design, high contrast.
+- Colors: neutral light background; one primary accent color for buttons and key metrics; green/amber/red status colors.
+- Typography: simple sans-serif, clear hierarchy (titles > section labels > data).
+- Cards with subtle shadows, rounded corners, consistent spacing.
+
+Interactions and behavior
+- Primary options as large tappable cards/buttons for mobile friendliness.
+- Start test with prominent “Start Test” button inside each section.
+- Show loading/animation while running tests, then reveal results.
+- Responsive layout:
+  - Desktop: options side by side, results and history below.
+  - Mobile: stacked vertically, full-width buttons, collapsible history.
+- Print view optimized to show logo, selected results, and history table without navigation clutter.
